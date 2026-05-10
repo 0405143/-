@@ -146,7 +146,7 @@ npm run dev
 
 ### 9.1 后端地址配置
 
-编辑：`gdy2/config/index.js`
+编辑：`ylg/config/index.js`
 
 - `baseURL`：本地可用 `http://localhost:8080`
 - 真机联调建议改为同网段 IP，如 `http://192.168.x.x:8080`
